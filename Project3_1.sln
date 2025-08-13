@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project3_1", "Project3_1\Project3_1.csproj", "{A8B80C71-AEED-457E-B6E3-3A985C5F6BE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JsonParser", "JsonParser\JsonParser.csproj", "{F40306FC-F9C4-40AD-B2F7-94803F2531FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8B80C71-AEED-457E-B6E3-3A985C5F6BE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8B80C71-AEED-457E-B6E3-3A985C5F6BE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8B80C71-AEED-457E-B6E3-3A985C5F6BE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8B80C71-AEED-457E-B6E3-3A985C5F6BE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F40306FC-F9C4-40AD-B2F7-94803F2531FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F40306FC-F9C4-40AD-B2F7-94803F2531FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F40306FC-F9C4-40AD-B2F7-94803F2531FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F40306FC-F9C4-40AD-B2F7-94803F2531FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
